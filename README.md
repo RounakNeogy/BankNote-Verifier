@@ -1,4 +1,4 @@
-# SVM Tutorial & Analysis — Banknote Authentication Dataset
+# Custom SVM — Banknote Authentication Dataset
 
 ## Overview
 This notebook demonstrates the implementation and analysis of **Support Vector Machines (SVMs)** using the **Banknote Authentication dataset** from the UCI Repository.  
